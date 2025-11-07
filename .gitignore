@@ -1,0 +1,88 @@
+# ====================================
+# 🚀 Projet : fraude-bancaire-ML
+# Auteur : fabrice-creator
+# Description : Projet de détection de fraude bancaire
+# ====================================
+
+# -------------------------------
+# 🔹 Dossiers de cache et temporaires
+# -------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env/
+.venv/
+venv/
+.envrc
+.env.local
+
+# -------------------------------
+# 🔹 Données et modèles volumineux
+# -------------------------------
+data/creditcard.csv
+data/*.zip
+data/*.tar
+data/*.gz
+data/*.json
+models/*.pkl
+models/*.h5
+models/*.joblib
+
+# -------------------------------
+# 🔹 Fichiers générés par Streamlit
+# -------------------------------
+streamlit/
+dashboard/__pycache__/
+dashboard/*.log
+
+# -------------------------------
+# 🔹 Fichiers de sortie / export
+# -------------------------------
+*.csv
+!data/transactions_test.csv   # On garde le fichier d'exemple pour la démo
+exports/
+outputs/
+reports/
+results/
+logs/
+
+# -------------------------------
+# 🔹 Environnements virtuels / dépendances
+# -------------------------------
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# -------------------------------
+# 🔹 Notebooks et caches
+# -------------------------------
+notebooks/.ipynb_checkpoints/
+.notebooks_cache/
+*.nbconvert.ipynb
+
+# -------------------------------
+# 🔹 Autres fichiers inutiles
+# -------------------------------
+*.bak
+*.swp
+*.tmp
+*.log
+*.old
+*.orig
+
+# -------------------------------
+# 🔹 OS spécifiques
+# -------------------------------
+.DS_Store
+ehthumbs.db
+Icon?
+desktop.ini
